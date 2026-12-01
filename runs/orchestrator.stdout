@@ -1,0 +1,6 @@
+==== llama-cli start 2026-11-30 20:22:16 PST ====
+cmd: /home/jake/src/llama-tt/build/bin/llama-cli -m /home/jake/src/llama-tt/models/SmolLM2-135M-Instruct-Q8_0.gguf -ngl 99 -nkvo -n 32 -no-cnv -p Write a one-sentence greeting to a new colleague. --seed 1 -c 512
+/home/jake/src/llama-tt/runs/run-short-test.sh: line 70: 28306 Aborted                 timeout --signal=INT --kill-after=20s "$remain" "$@" >> "$logfile" 2>&1
+==== llama-cli exit 134 2026-11-30 20:22:21 PST ====
+skipping bench/trace (cli_ec=134 now=20:22:21)
+==== orchestrator done 2026-11-30 20:22:25 PST cli_ec=134 ====
